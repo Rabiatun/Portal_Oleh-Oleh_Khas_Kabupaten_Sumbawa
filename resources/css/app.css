@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@source '../views';
+
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../fonts/inter-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Inter';
+    font-style: italic;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../fonts/inter-latin-wght-italic.woff2') format('woff2');
+}
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    /* Hijau Alam (Forest / Emerald Green) — Navigasi publik & panel toko */
+    --color-brand-50: #ebf3ee;
+    --color-brand-100: #a7d9c5;
+    --color-brand-600: #15803d;
+    --color-brand-700: #0f3f2e;
+    /* Terakota / Jingga Hangat — CTA & filter aktif */
+    --color-accent-50: #fff4e5;
+    --color-accent-100: #f8d1b3;
+    --color-accent-500: #ea580c;
+    --color-accent-600: #c2410c;
+    --color-accent-800: #9c3220;
+    /* Warna Netral */
+    --color-gold: #e5a93c;
+    --color-cream: #f5f2eb;
+    --color-paper: #fafaf9;
+}
+
+@layer base {
+    body { @apply bg-paper font-sans text-slate-900 antialiased; }
+    button:not(:disabled) { cursor: pointer; }
+    dialog { margin: auto; }
+    body:has(dialog[open]) { overflow: hidden; }
+}

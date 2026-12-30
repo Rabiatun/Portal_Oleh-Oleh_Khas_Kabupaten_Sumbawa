@@ -1,0 +1,35 @@
+<?php
+
+return [
+    'toko' => [
+        1 => ['nama' => 'Arti Madu & Sari Alam Sumbawa', 'lokasi' => 'Sumbawa', 'kategori' => 'Madu & hasil hutan', 'status' => 'Terverifikasi'],
+        2 => ['nama' => 'Berkah Madu Hutan Sumbawa', 'lokasi' => 'Alas', 'kategori' => 'Madu & hasil hutan', 'status' => 'Terverifikasi'],
+        3 => ['nama' => 'Dapur Rasa Alas', 'lokasi' => 'Alas', 'kategori' => 'Kuliner & oleh-oleh', 'status' => 'Menunggu'],
+        4 => ['nama' => 'Dapur Sari Samawa', 'lokasi' => 'Sumbawa Besar', 'kategori' => 'Kuliner & oleh-oleh', 'status' => 'Menunggu'],
+        5 => ['nama' => 'Galeri Tenun Kre Alang Sumbawa', 'lokasi' => 'Sumbawa Besar', 'kategori' => 'Tenun & kerajinan', 'status' => 'Terverifikasi'],
+        6 => ['nama' => 'Kopi Bukit Batulanteh', 'lokasi' => 'Batulanteh', 'kategori' => 'Kopi & minuman', 'status' => 'Menunggu'],
+        7 => ['nama' => 'Madu Lestari Samawa', 'lokasi' => 'Lantung', 'kategori' => 'Madu & hasil hutan', 'status' => 'Menunggu'],
+        8 => ['nama' => 'Minyak Sumbawa & Herbal Nusantara', 'lokasi' => 'Sumbawa Besar', 'kategori' => 'Obat tradisional & herbal', 'status' => 'Terverifikasi'],
+        9 => ['nama' => 'Oleh-Oleh Lembah Moyo', 'lokasi' => 'Moyo Hulu', 'kategori' => 'Kuliner & oleh-oleh', 'status' => 'Menunggu'],
+        10 => ['nama' => 'Susu Kuda Liar Sumbawa Original', 'lokasi' => 'Sumbawa Besar', 'kategori' => 'Minuman tradisional', 'status' => 'Terverifikasi'],
+        11 => ['nama' => 'Tenun Lestari Poto', 'lokasi' => 'Moyo Hilir', 'kategori' => 'Tenun & kerajinan', 'status' => 'Menunggu'],
+        12 => ['nama' => 'UD. Tina Tini Oleh-Oleh Sumbawa', 'lokasi' => 'Sumbawa Besar', 'kategori' => 'Kuliner & oleh-oleh', 'status' => 'Terverifikasi'],
+    ],
+    'produk' => [
+        1 => ['nama' => 'Japla Kopi Arabika Tepal (Drip Bag / Sachet) 12gr', 'toko' => 'Tidak tercantum', 'kategori' => 'Makanan & Minuman', 'harga' => 'Rp 15.000', 'status' => 'Tayang'],
+        2 => ['nama' => 'Kain Tenun Kre Alang Motif Bintang', 'toko' => 'Galeri Tenun Kre Alang Sumbawa', 'kategori' => 'Kerajinan & Tekstil', 'harga' => 'Rp 700.000', 'status' => 'Tayang'],
+        3 => ['nama' => 'Kain Tenun Kre Alang Motif Kemang Satange', 'toko' => 'Galeri Tenun Kre Alang Sumbawa', 'kategori' => 'Kerajinan & Tekstil', 'harga' => 'Rp 1.150.000', 'status' => 'Tayang'],
+        4 => ['nama' => 'Kopi Bubuk Organik Tepal Sumbawa (Robusta)', 'toko' => 'Tidak tercantum', 'kategori' => 'Makanan & Minuman', 'harga' => 'Rp 45.000', 'status' => 'Tayang'],
+        5 => ['nama' => 'Kopi Robusta Batulanteh', 'toko' => 'UD. Tina Tini Oleh-Oleh Sumbawa', 'kategori' => 'Makanan & Minuman', 'harga' => 'Rp 65.000', 'status' => 'Draf'],
+        6 => ['nama' => 'Kue Kering Khas Alas', 'toko' => 'Dapur Rasa Alas', 'kategori' => 'Makanan & Minuman', 'harga' => 'Rp 40.000', 'status' => 'Draf'],
+        7 => ['nama' => 'Madu Caca Raw Honey Sumbawa 500gr', 'toko' => 'Tidak tercantum', 'kategori' => 'Obat Tradisional & Herbal', 'harga' => 'Rp 115.000', 'status' => 'Tayang'],
+        8 => ['nama' => 'Madu Hutan Asli Sumbawa Super 200gr', 'toko' => 'Arti Madu & Sari Alam Sumbawa', 'kategori' => 'Obat Tradisional & Herbal', 'harga' => 'Rp 65.000', 'status' => 'Tayang'],
+        9 => ['nama' => 'Madu Hutan Sumbawa Shihhah 500gr', 'toko' => 'Berkah Madu Hutan Sumbawa', 'kategori' => 'Obat Tradisional & Herbal', 'harga' => 'Rp 110.000', 'status' => 'Tayang'],
+        10 => ['nama' => 'Madu Lestari Samawa', 'toko' => 'Madu Lestari Samawa', 'kategori' => 'Makanan & Minuman', 'harga' => 'Rp 80.000', 'status' => 'Draf'],
+        11 => ['nama' => 'Manjareal Raja Rasa (Standing Pouch)', 'toko' => 'UD. Tina Tini Oleh-Oleh Sumbawa', 'kategori' => 'Kue & Jajanan Tradisional', 'harga' => 'Rp 25.000', 'status' => 'Tayang'],
+        12 => ['nama' => 'Manjareal Sasopo Ate (Kemasan Kotak)', 'toko' => 'UD. Tina Tini Oleh-Oleh Sumbawa', 'kategori' => 'Kue & Jajanan Tradisional', 'harga' => 'Rp 35.000', 'status' => 'Tayang'],
+        13 => ['nama' => 'Minyak Sumbawa Asli Cap Menjangan 140ml', 'toko' => 'Minyak Sumbawa & Herbal Nusantara', 'kategori' => 'Obat Tradisional & Herbal', 'harga' => 'Rp 50.000', 'status' => 'Tayang'],
+        14 => ['nama' => 'Permen Susu Kerbau Asli Sumbawa', 'toko' => 'Tidak tercantum', 'kategori' => 'Kue & Jajanan Tradisional', 'harga' => 'Rp 20.000', 'status' => 'Tayang'],
+        15 => ['nama' => 'Susu Kuda Liar Asli Sumbawa 500ml', 'toko' => 'Susu Kuda Liar Sumbawa Original', 'kategori' => 'Makanan & Minuman', 'harga' => 'Rp 75.000', 'status' => 'Tayang'],
+    ],
+];
