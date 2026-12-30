@@ -35,7 +35,7 @@
 
                     <div class="mt-5 border-t border-slate-100 pt-5">
                         <h2 class="text-sm font-semibold">{{ __('Deskripsi produk') }}</h2>
-                        <p class="mt-2 text-sm leading-relaxed text-slate-700">{{ $produk['deskripsi'] }}</p>
+                        <p class="mt-2 text-sm leading-relaxed text-slate-700">{{ app()->getLocale() === 'en' && ! empty($produk['deskripsi_en']) ? $produk['deskripsi_en'] : $produk['deskripsi'] }}</p>
                     </div>
                 </div>
 

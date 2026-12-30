@@ -111,7 +111,7 @@ Sebagai pengunjung:
 3. Klik kartu produk untuk membuka `/produk/{id}`, atau kartu toko untuk membuka `/toko/{id}` dan melihat seluruh produk milik toko tersebut.
 4. Tekan tombol simpan (ikon bookmark) pada kartu atau halaman detail untuk menambahkan/menghapus item dari daftar favorit. Data tersimpan di `localStorage` browser dengan key `tersimpan:produk` dan `tersimpan:toko`, tanpa perlu akun.
 5. Buka `/tersimpan` untuk melihat seluruh produk dan toko yang pernah disimpan.
-6. Ganti bahasa antarmuka melalui pilihan di navbar; pilihan disimpan di session lewat route `/lang/{locale}`.
+6. Ganti bahasa antarmuka melalui pilihan di navbar; pilihan disimpan di session lewat route `/lang/{locale}`. Selain label antarmuka, deskripsi produk juga berganti mengikuti bahasa aktif (fixture menyediakan `deskripsi` untuk Indonesia dan `deskripsi_en` untuk Inggris), sementara nama produk dan nama toko tetap ditampilkan dalam bahasa aslinya.
 
 Sebagai pengelola (mode prototipe):
 
@@ -121,7 +121,7 @@ Sebagai pengelola (mode prototipe):
 Mengubah data contoh:
 
 1. Semua isi katalog, toko, produk, kategori, serta daftar pengajuan admin berada di `config/dummy.php`, `config/dummy_toko.php`, `config/dummy_admin.php`, dan `config/dummy_katalog_admin.php`.
-2. Edit array pada file tersebut, lalu jalankan `php artisan config:clear` agar perubahan langsung terbaca tanpa cache konfigurasi lama.
+2. Edit array pada file tersebut, lalu jalankan `php artisan config:clear` agar perubahan langsung terbaca tanpa cache konfigurasi lama. Untuk produk, setiap item memiliki `deskripsi` (Indonesia) dan `deskripsi_en` (Inggris) yang dipilih otomatis sesuai bahasa aktif.
 
 ## Reproduksi
 

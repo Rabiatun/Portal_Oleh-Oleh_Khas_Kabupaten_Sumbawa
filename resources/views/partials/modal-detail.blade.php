@@ -6,12 +6,12 @@
         <p data-isi="harga" class="mt-1 font-semibold text-[#9c3220]"></p>
         <p data-isi="deskripsi" class="mt-4 text-sm leading-relaxed text-slate-700"></p>
         <dl class="mt-4 space-y-2 text-sm">
-            <div data-baris-toko><dt class="text-slate-500">Toko</dt><dd data-isi="toko" class="font-medium"></dd></div>
-            <div class="hidden [&:has(dd:not(:empty))]:block"><dt class="text-slate-500">Alamat</dt><dd data-isi="alamat" class="font-medium"></dd></div>
+            <div data-baris-toko><dt class="text-slate-500">{{ __('Toko') }}</dt><dd data-isi="toko" class="font-medium"></dd></div>
+            <div class="hidden [&:has(dd:not(:empty))]:block"><dt class="text-slate-500">{{ __('Alamat') }}</dt><dd data-isi="alamat" class="font-medium"></dd></div>
         </dl>
         <div class="mt-6 flex flex-col gap-2">
-            <a data-link-detail href="#" class="hidden w-full rounded-xl border border-brand-600 py-2.5 text-center text-sm font-semibold text-brand-700 hover:bg-brand-50">Lihat Halaman Detail →</a>
-            <button type="button" data-modal-close class="w-full rounded-xl bg-brand-700 py-3 text-sm font-semibold text-white hover:bg-brand-600">Tutup</button>
+            <a data-link-detail href="#" class="hidden w-full rounded-xl border border-brand-600 py-2.5 text-center text-sm font-semibold text-brand-700 hover:bg-brand-50">{{ __('Lihat Halaman Detail') }} →</a>
+            <button type="button" data-modal-close class="w-full rounded-xl bg-brand-700 py-3 text-sm font-semibold text-white hover:bg-brand-600">{{ __('Tutup') }}</button>
         </div>
     </div>
 </dialog>
